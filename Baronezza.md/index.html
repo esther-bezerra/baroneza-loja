@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Baroneza - Moda</title>
+
+    <link rel="icon" href="assets/img/logo_baroneza_1.jpg" />
+
+    <!-- Bootstrap icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="css/estilo.css" rel="stylesheet" />
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light" id="navegacao">
+    <div class="container px-4 px-lg-5">
+
+        <img id="logo" src="assets/img/PODER FOGO.svg" alt="Logo">
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <ul class="navbar-nav me-auto ms-lg-4">
+                <li class="nav-item">
+                    <a class="nav-link" href="externos/cadastro.html">Cadastro</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Loja</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="externos/todosprodutos.html">Todos Produtos</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="externos/ediçaolimitada.html">Edições Limitadas</a></li>
+                        <li><a class="dropdown-item" href="externos/GALA.html">Gala</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- Pesquisa -->
+            <div class="search-bar d-flex me-3">
+                <input type="text" class="form-control" placeholder="Pesquisar...">
+                <button class="btn btn-outline-dark ms-2">
+                    <img src="assets/img/search-heart.svg" alt="Buscar">
+                </button>
+            </div>
+
+            <!-- Carrinho -->
+            <a href="externos/carrinho.html" class="btn btn-outline-dark d-flex align-items-center">
+                <i class="bi-cart-fill me-1"></i>
+                Carrinho
+                <span class="badge bg-dark text-white ms-1 rounded-pill">0</span>
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+<!-- carrosel -->
+<div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="assets/img/carrosel.biquini.jpg" class="d-block w-100" alt="Biquínis">
+        </div>
+        <div class="carousel-item">
+            <img src="assets/img/carrosel.verao.png" class="d-block w-100" alt="Verão">
+        </div>
+        <div class="carousel-item">
+            <img src="assets/img/carrosel.ia.png" class="d-block w-100" alt="Novidades">
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev"></button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next"></button>
+</div>
+
+<!-- PRODUTO DESTAQUE -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <img class="img-fluid" src="assets/img/conjunto_cropsaia.jpg" alt="Conjunto">
+            </div>
+
+            <div class="col-md-6">
+                <div class="small mb-1">Conjunto cropped e short saia</div>
+                <h1 class="fw-bold">Item em promoção!</h1>
+
+                <div class="fs-5 mb-3">
+                    <span class="text-decoration-line-through">R$365,00</span>
+                    <span class="fw-bold">R$250,00</span>
+                </div>
+
+                <p>
+                    Conjunto viscolinho cropped alcinha babados e short saia estampado.
+                </p>
+
+                <div class="d-flex">
+                    <input class="form-control text-center me-3" type="number" value="1" style="max-width: 80px;">
+                    
+                    <a href="externos/carrinho.html" class="btn btn-outline-dark">
+                        <i class="bi-cart-fill me-1"></i>Adicionar
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Produtos mais pesquisados</h2>
+
+        <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4">
+
+            <!-- CARD 1 -->
+            <div class="col">
+                <div class="card h-100">
+                    <img src="assets/img/vest_tule_branco.webp" class="card-img-top" alt="Gala">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">GALA</h5>
+                        ENTRE R$1000,00 - R$3.000,00
+                    </div>
+                    <div class="card-footer text-center bg-transparent">
+                        <a class="btn btn-outline-dark" href="externos/GALA.html">Explorar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col">
+                <div class="card h-100">
+                    <div class="badge bg-dark text-white position-absolute m-2">TOP 1</div>
+                    <img src="assets/img/tutti.jpg" class="card-img-top" alt="Vestido">
+                    <div class="card-body text-center">
+                        <h6>Vestido branco com bolas</h6>
+                        <span class="text-muted text-decoration-line-through">R$480,00</span>
+                        <div>R$350,00</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col">
+                <div class="card h-100">
+                    <img src="assets/img/vestido_longo_para_festa_um_ombro_acetinado_com_fenda.webp"
+                        class="card-img-top" alt="Vestido azul">
+                    <div class="card-body text-center">
+                        <h6>Vestido azul longo</h6>
+                        <span class="text-muted text-decoration-line-through">R$1.700,00</span>
+                        <div>R$1.499,99</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="col">
+                <div class="card h-100">
+                    <img src="assets/img/vestido_vermelho_midi_ombro_nico_glitter_2_.jpg"
+                        class="card-img-top" alt="Vestido vermelho">
+                    <div class="card-body text-center">
+                        <h6>Vestido vermelho com glitter</h6>
+                        <span class="text-muted text-decoration-line-through">R$1.700,00</span>
+                        <div>R$1.499,99</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer class="py-4" id="rodape">
+    <p class="text-center m-0">© Baroneza 2023</p>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/scripts.js"></script>
+
+</body>
+</html>

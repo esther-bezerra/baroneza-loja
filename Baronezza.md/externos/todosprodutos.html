@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Todos os Produtos</title>
+
+<link href="../css/estilo.css" rel="stylesheet">
+<link href="../css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="barrap">
+    <a href="../index.html">
+        <img id="lc" src="../assets/img/PODER FOGO.svg" alt="Logo">
+    </a>
+    <h1>NOSSOS PRODUTOS</h1>
+</div>
+
+<section class="py-5 bg-light">
+<div class="container">
+
+<div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4">
+
+<!-- PRODUTO -->
+<div class="col">
+<div class="card h-100">
+<img src="../assets/img/vest_tule_branco.webp" class="card-img-top" alt="Vestido branco">
+<div class="card-body text-center">
+<h5>Vestido branco transparente</h5>
+<p>R$ 1000,00</p>
+</div>
+<div class="card-footer text-center">
+<button class="btn btn-outline-dark"
+onclick="adicionarCarrinho('Vestido branco transparente', 1000)">
+Adicionar ao carrinho
+</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUTO -->
+<div class="col">
+<div class="card h-100">
+<div class="badge bg-dark text-white position-absolute m-2">TOP 1</div>
+<img src="../assets/img/Vestido azul bebê com glitter.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Vestido azul bebê com glitter</h5>
+<p>R$ 1800,00</p>
+</div>
+<div class="card-footer text-center">
+<button class="btn btn-outline-dark"
+onclick="adicionarCarrinho('Vestido azul bebê com glitter', 1800)">
+Adicionar ao carrinho
+</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUTO -->
+<div class="col">
+<div class="card h-100">
+<img src="../assets/img/Vestido longo com decote vintage.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Vestido vermelho vintage</h5>
+<p><s>R$3000,00</s> R$2399,99</p>
+</div>
+<div class="card-footer text-center">
+<button class="btn btn-outline-dark"
+onclick="adicionarCarrinho('Vestido vermelho vintage', 2399.99)">
+Adicionar ao carrinho
+</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUTO -->
+<div class="col">
+<div class="card h-100">
+<img src="../assets/img/VESTIDO ROXO COM FENDA.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Vestido roxo com fenda</h5>
+<p>R$1099,99</p>
+</div>
+<div class="card-footer text-center">
+<button class="btn btn-outline-dark"
+onclick="adicionarCarrinho('Vestido roxo com fenda', 1099.99)">
+Adicionar ao carrinho
+</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUTO -->
+<div class="col">
+<div class="card h-100">
+<img src="../assets/img/vest-brancoverao.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Vestido branco verão</h5>
+<p><s>R$1000,00</s> R$700,00</p>
+</div>
+<div class="card-footer text-center">
+<button class="btn btn-outline-dark"
+onclick="adicionarCarrinho('Vestido branco verão', 700)">
+Adicionar ao carrinho
+</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUTO -->
+<div class="col">
+<div class="card h-100">
+<img src="../assets/img/conjunto-verao-laranja.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Conjunto Orange & Sand</h5>
+<p>R$299,99</p>
+</div>
+<div class="card-footer text-center">
+<button class="btn btn-outline-dark"
+onclick="adicionarCarrinho('Conjunto Orange & Sand', 299.99)">
+Adicionar ao carrinho
+</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUTO -->
+<div class="col">
+<div class="card h-100">
+<img src="../assets/img/biquini-verao.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Biquíni verão</h5>
+<p>R$74,99</p>
+</div>
+<div class="card-footer text-center">
+<button class="btn btn-outline-dark"
+onclick="adicionarCarrinho('Biquíni verão', 74.99)">
+Adicionar ao carrinho
+</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUTO -->
+<div class="col">
+<div class="card h-100">
+<img src="../assets/img/tutti.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Vestido bolas coloridas</h5>
+<p><s>R$480,00</s> R$350,00</p>
+</div>
+<div class="card-footer text-center">
+<button class="btn btn-outline-dark"
+onclick="adicionarCarrinho('Vestido bolas coloridas', 350)">
+Adicionar ao carrinho
+</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer class="py-4 bg-dark text-center text-white">
+<a href="../index.html" class="text-white">Voltar à página inicial</a>
+</footer>
+
+<script src="../js/carrinho.js"></script>
+
+</body>
+</html>

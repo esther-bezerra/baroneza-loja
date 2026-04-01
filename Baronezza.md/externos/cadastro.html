@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="../css/cadastro.css" rel="stylesheet">
+<link href="../css/estilo.css" rel="stylesheet">
+
+<title>Cadastro</title>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="../index.html">
+        <img id="lc" src="../assets/img/PODER FOGO.svg" alt="Logo">
+    </a>
+    <h1>Cadastro - BARONEZA</h1>
+</div>
+
+<form id="formCadastro">
+
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            <label>Email</label>
+            <input type="email" id="email" class="form-control" required>
+        </div>
+
+        <div class="form-group col-md-6">
+            <label>Senha</label>
+            <input type="password" id="senha" class="form-control" required minlength="6">
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Endereço</label>
+        <input type="text" id="endereco" class="form-control" required>
+    </div>
+
+    <div class="form-group">
+        <label>Complemento</label>
+        <input type="text" id="complemento" class="form-control">
+    </div>
+
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            <label>Cidade</label>
+            <input type="text" id="cidade" class="form-control" required>
+        </div>
+
+        <div class="form-group col-md-4">
+            <label>Estado</label>
+            <select id="estado" class="form-control" required>
+                <option value="">Escolher...</option>
+                <option>SP</option>
+                <option>RJ</option>
+                <option>MG</option>
+                <option>ES</option>
+            </select>
+        </div>
+
+        <div class="form-group col-md-2">
+            <label>CEP</label>
+            <input type="text" id="cep" class="form-control" required maxlength="9">
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Cadastrar</button>
+
+    <p id="mensagem" style="margin-top:10px;"></p>
+
+</form>
+
+<footer>
+    <p style="text-align:center;">© Baroneza 2023</p>
+</footer>
+
+<script>
+// máscara CEP
+document.getElementById("cep").addEventListener("input", function(e){
+    let v = e.target.value.replace(/\D/g, "");
+    if(v.length > 5) v = v.replace(/^(\d{5})(\d)/, "$1-$2");
+    e.target.value = v;
+});
+
+document.getElementById("formCadastro").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value;
+    const senha = document.getElementById("senha").value;
+
+    let usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+
+    // verifica duplicado
+    const existe = usuarios.find(user => user.email === email);
+    if (existe) {
+        mostrarMensagem("Esse email já está cadastrado!", "red");
+        return;
+    }
+
+    const usuario = {
+        email,
+        senha,
+        endereco: document.getElementById("endereco").value,
+        complemento: document.getElementById("complemento").value,
+        cidade: document.getElementById("cidade").value,
+        estado: document.getElementById("estado").value,
+        cep: document.getElementById("cep").value
+    };
+
+    usuarios.push(usuario);
+    localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+    mostrarMensagem("Cadastro realizado com sucesso!", "green");
+
+    setTimeout(() => {
+        window.location.href = "../index.html";
+    }, 1500);
+});
+
+function mostrarMensagem(msg, cor) {
+    const el = document.getElementById("mensagem");
+    el.innerText = msg;
+    el.style.color = cor;
+}
+</script>
+
+</body>
+</html>

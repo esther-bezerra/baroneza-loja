@@ -1,0 +1,112 @@
+/* BODY */
+body {
+  background-color: #ffffff;
+  color: #3d1523;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #3d1523;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+/* LOGO */
+#lc {
+  width: 140px;
+  height: auto;
+}
+
+/* TÍTULO */
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  color: #ffffff;
+  flex: 1;
+}
+
+/* FORM */
+form {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* LABEL */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* INPUTS */
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #3d1523;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+/* FOCUS */
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #5a1f33;
+}
+
+/* BOTÃO */
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #3d1523;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HOVER BOTÃO */
+button:hover {
+  background-color: #5a1f33;
+  transform: scale(1.03);
+}
+
+/* FOOTER */
+#rodape {
+  background-color: #3d1523 !important;
+  width: 100%;
+  padding: 15px 0;
+  text-align: center;
+  color: #fff;
+  margin-top: 40px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  #lc {
+    width: 100px;
+  }
+}
